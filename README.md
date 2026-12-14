@@ -27,17 +27,17 @@ The model is designed to answer three commercial finance questions:
 ## Model Snapshots
 
 ### 1. Executive Commercial & Margin Summary
-![Executive Commercial and Margin Summary](images/executive_summary.png)
+![Executive Commercial and Margin Summary](images/executive%20summary.png)
 
 ### 2. Portfolio Diagnostics & Margin Leak Ranking
-![Portfolio Diagnostics and Margin Leak Ranking](images/portfolio_diagnostics.png)
+![Portfolio Diagnostics and Margin Leak Ranking](images/portfolio%20diagnostics.png)
 
 ### 3. Pricing, Promo Cap & Range Scenarios
-![Pricing, Promo Cap and Range Scenarios](images/pricing_range_scenarios.png)
+![Pricing, Promo Cap and Range Scenarios](images/pricing%20range%20scenarios.png)
 
 ## Modeling Standards and Workbook Architecture
 
-The master workbook (`Final_Portfolio_Deliverables/Thames_Vale_SKU_Profitability_and_Pricing_Model_FINAL.xlsx`) is macro-free and uses dynamic conditional logic (`IF`, `IFS`, `SUMIFS`, `AVERAGEIFS`) with locked assumption references:
+The master workbook (`Final Portfolio Deliverables/SKU Profitability and Pricing Model.xlsx`) is macro-free and uses dynamic conditional logic (`IF`, `IFS`, `SUMIFS`, `AVERAGEIFS`) with locked assumption references:
 - **Tabs Included:**
   - `Executive_Summary`: Portfolio revenue, landed COGS, GtN waterfall, and scenario comparison.
   - `Landed_Cost_Engine`: Multi-currency FX conversion (USD/EUR to GBP), Incoterm-conditional freight, UKGT customs duty on CIF value, and UK port handling.
@@ -49,15 +49,15 @@ The master workbook (`Final_Portfolio_Deliverables/Thames_Vale_SKU_Profitability
 ## Repository Structure
 
 ```text
-Final_Portfolio_Deliverables/
-  Thames_Vale_Commercial_Director_Pitch_Memo.pdf
-  Thames_Vale_SKU_Profitability_and_Pricing_Model_FINAL.xlsx
+Final Portfolio Deliverables/
+  Commercial Director Pitch Memo.pdf
+  SKU Profitability and Pricing Model.xlsx
 Raw Data/
-  Thames_Vale_48_SKU_Commercial_Dataset.csv
+  48 SKU Commercial Dataset.csv
 images/
-  executive_summary.png
-  portfolio_diagnostics.png
-  pricing_range_scenarios.png
+  executive summary.png
+  portfolio diagnostics.png
+  pricing range scenarios.png
 .gitignore
 README.md
 ```
