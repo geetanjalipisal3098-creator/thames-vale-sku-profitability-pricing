@@ -3,6 +3,9 @@
 ~$*.docx
 ~$*.pdf
 
+# Project capsules / instructions
+*Project_Capsule*.docx
+
 # OS generated files
 .DS_Store
 Thumbs.db
