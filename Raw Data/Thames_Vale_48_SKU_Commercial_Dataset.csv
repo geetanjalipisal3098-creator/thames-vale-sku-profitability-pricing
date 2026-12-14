@@ -1,0 +1,49 @@
+SKU_ID,Product_Name,Category,Origin_Country,Incoterm,Supplier_Currency,Supplier_Unit_Cost_FCY,Unit_Weight_Kg,Unit_Volume_m3,UK_Customs_Duty_Rate,Sales_Channel,Annual_Units_Sold,UK_RRP_Ex_VAT_GBP,Avg_Promo_Trade_Discount_Pct,Retailer_Rebate_Pct,Customer_Return_Rate_Pct,UK_Fulfilment_Per_Unit_GBP,Customer_Payment_Terms_Days
+TVH-101,Cast Iron Dutch Oven 5L,Kitchen & Dining,China,FOB,USD,18.5,5.8,0.028,0.065,UK Retail Partners (B2B),1450,58.0,0.16,0.06,0.03,1.15,60
+TVH-102,Bamboo Chopping Board Set (3pc),Kitchen & Dining,Vietnam,FOB,USD,5.2,2.1,0.012,0.0,UK Direct (Online),3200,22.0,0.08,0.0,0.02,2.92,0
+TVH-103,Stoneware Dinnerware Set (12pc),Kitchen & Dining,Portugal,DDP,EUR,21.0,7.4,0.036,0.0,UK Direct (Online),1100,54.0,0.05,0.0,0.06,4.25,0
+TVH-104,Stainless Steel Vacuum Flask 1L,Kitchen & Dining,China,CIF,USD,4.1,0.65,0.004,0.047,UK Retail Partners (B2B),4800,19.5,0.22,0.04,0.02,1.15,60
+TVH-105,Artisan Olive Wood Salad Bowl,Kitchen & Dining,India,FOB,USD,7.8,1.4,0.015,0.025,UK Direct (Online),1650,28.0,0.05,0.0,0.03,2.75,0
+TVH-106,Borosilicate Glass Storage Jars (4pc),Kitchen & Dining,China,FOB,USD,4.9,1.9,0.018,0.045,UK Direct (Online),2900,18.0,0.12,0.0,0.05,2.88,0
+TVH-107,Copper Hammered Moscow Mule Mugs (2pc),Kitchen & Dining,India,CIF,USD,6.4,0.8,0.006,0.047,UK Retail Partners (B2B),1400,25.0,0.18,0.06,0.02,1.15,60
+TVH-108,Electric Milk Frother & Warmer,Kitchen & Dining,China,FOB,USD,11.2,1.1,0.009,0.027,UK Direct (Online),2100,36.0,0.07,0.0,0.04,2.67,0
+TVH-109,Linen Tablecloth & Napkins Set,Kitchen & Dining,Portugal,EXW,EUR,14.5,1.2,0.008,0.0,UK Direct (Online),950,45.0,0.04,0.0,0.02,2.7,0
+TVH-110,Acacia Knife Block with 5 Knives,Kitchen & Dining,China,FOB,USD,13.8,3.2,0.016,0.085,UK Retail Partners (B2B),1300,44.0,0.2,0.04,0.03,1.15,60
+TVH-111,Ceramic Pour-Over Coffee Dripper,Kitchen & Dining,Vietnam,FOB,USD,3.4,0.7,0.005,0.05,UK Direct (Online),2600,16.5,0.05,0.0,0.03,2.57,0
+TVH-112,Heavy-Gauge Roasting Tin Set,Kitchen & Dining,China,CIF,USD,6.9,2.6,0.022,0.047,UK Direct (Online),2400,21.0,0.15,0.0,0.03,3.05,0
+TVH-113,Merino Wool Throw Blanket,Soft Furnishings,India,FOB,USD,16.0,1.5,0.014,0.08,UK Retail Partners (B2B),1250,55.0,0.17,0.06,0.03,1.15,60
+TVH-114,Velvet Cushion Cover Pair (45x45cm),Soft Furnishings,China,FOB,USD,3.8,0.45,0.004,0.12,UK Direct (Online),4500,18.0,0.1,0.0,0.02,2.51,0
+TVH-115,Handwoven Jute Area Rug (160x230cm),Soft Furnishings,India,FOB,USD,26.5,8.5,0.065,0.08,UK Direct (Online),780,72.0,0.08,0.0,0.06,4.53,0
+TVH-116,Organic Cotton Waffle Bath Towels (2pc),Soft Furnishings,Portugal,DDP,EUR,12.8,1.6,0.011,0.0,UK Retail Partners (B2B),2200,38.0,0.18,0.04,0.02,1.15,60
+TVH-117,Quilted Bedspread King Size,Soft Furnishings,India,CIF,USD,22.0,3.4,0.032,0.12,UK Direct (Online),920,68.0,0.07,0.0,0.04,3.25,0
+TVH-118,Blackout Linen Curtains (Pair),Soft Furnishings,China,FOB,USD,15.4,2.8,0.02,0.12,UK Direct (Online),1500,49.0,0.09,0.0,0.05,3.1,0
+TVH-119,Faux Fur Lumbar Cushion Filled,Soft Furnishings,China,FOB,USD,5.6,1.1,0.025,0.12,UK Retail Partners (B2B),2800,17.5,0.26,0.06,0.04,1.15,60
+TVH-120,Tufted Cotton Bath Mat,Soft Furnishings,India,FOB,USD,4.3,0.95,0.007,0.12,UK Direct (Online),3100,16.0,0.08,0.0,0.02,2.64,0
+TVH-121,Woven Seagrass Belly Basket,Soft Furnishings,Vietnam,FOB,USD,4.8,0.85,0.038,0.037,UK Direct (Online),2700,16.5,0.12,0.0,0.03,2.61,0
+TVH-122,Recycled Polyester Filled Duvet 10.5 Tog,Soft Furnishings,Poland,DDP,EUR,19.5,3.1,0.048,0.0,UK Retail Partners (B2B),1350,48.0,0.22,0.04,0.04,1.15,60
+TVH-123,Embroidered Table Runner,Soft Furnishings,India,EXW,USD,5.1,0.4,0.003,0.12,UK Direct (Online),1900,22.0,0.05,0.0,0.02,2.5,0
+TVH-124,Chunky Knit Pouffe Ottoman,Soft Furnishings,India,FOB,USD,24.0,4.9,0.075,0.08,UK Direct (Online),640,58.0,0.12,0.0,0.05,3.62,0
+TVH-125,Rattan Pendant Lampshade,Lighting & Decor,Vietnam,FOB,USD,8.2,1.2,0.045,0.037,UK Retail Partners (B2B),1850,34.0,0.2,0.06,0.05,1.15,60
+TVH-126,Brass & Marble Table Lamp,Lighting & Decor,India,CIF,USD,17.5,3.6,0.024,0.047,UK Direct (Online),1120,56.0,0.05,0.0,0.04,3.3,0
+TVH-127,Rechargeable Cordless LED Desk Lamp,Lighting & Decor,China,FOB,USD,7.4,0.75,0.006,0.027,UK Direct (Online),3400,29.0,0.09,0.0,0.03,2.59,0
+TVH-128,Soy Wax Scented Candle Trio,Lighting & Decor,Poland,DDP,EUR,6.2,1.3,0.006,0.0,UK Retail Partners (B2B),3900,24.0,0.18,0.04,0.02,1.15,60
+TVH-129,Arched Metal Wall Mirror (60x90cm),Lighting & Decor,China,FOB,USD,16.8,6.2,0.042,0.037,UK Direct (Online),890,52.0,0.07,0.0,0.07,3.95,0
+TVH-130,Ribbed Smoked Glass Vase (Tall),Lighting & Decor,Poland,EXW,EUR,7.9,1.8,0.016,0.0,UK Direct (Online),1600,28.0,0.05,0.0,0.05,2.85,0
+TVH-131,Ceramic Reed Diffuser Set,Lighting & Decor,China,FOB,USD,3.6,0.65,0.004,0.045,UK Retail Partners (B2B),4100,17.0,0.2,0.06,0.02,1.15,60
+TVH-132,Oak Wood Photo Frame Set (5pc),Lighting & Decor,Vietnam,FOB,USD,6.5,1.7,0.011,0.0,UK Direct (Online),2300,25.0,0.07,0.0,0.03,2.82,0
+TVH-133,Terracotta Planter Pot with Stand,Lighting & Decor,Vietnam,CIF,USD,9.4,4.1,0.03,0.05,UK Direct (Online),1450,27.0,0.12,0.0,0.06,3.42,0
+TVH-134,Industrial Wall Sconce Light,Lighting & Decor,China,FOB,USD,8.9,1.3,0.01,0.027,UK Retail Partners (B2B),1750,32.0,0.18,0.04,0.03,1.15,60
+TVH-135,Faux Olive Tree Potted (150cm),Lighting & Decor,China,FOB,USD,19.0,4.5,0.082,0.037,UK Direct (Online),960,54.0,0.14,0.0,0.04,3.52,0
+TVH-136,Brass Pillar Candle Holders (Set of 3),Lighting & Decor,India,FOB,USD,7.1,1.2,0.005,0.047,UK Direct (Online),1950,29.0,0.05,0.0,0.02,2.7,0
+TVH-137,Foldable Linen Storage Boxes (3pc),Storage & Lifestyle,China,FOB,USD,4.2,1.4,0.012,0.065,UK Retail Partners (B2B),3600,16.5,0.22,0.06,0.02,1.15,60
+TVH-138,Bamboo Laundry Hamper with Lid,Storage & Lifestyle,Vietnam,FOB,USD,10.5,3.3,0.048,0.037,UK Direct (Online),1550,32.0,0.11,0.0,0.04,3.22,0
+TVH-139,Stackable Acrylic Makeup Organiser,Storage & Lifestyle,China,CIF,USD,4.6,1.1,0.009,0.065,UK Direct (Online),2950,18.0,0.08,0.0,0.03,2.67,0
+TVH-140,Wall-Mounted Oak Coat Rack,Storage & Lifestyle,Poland,DDP,EUR,9.8,2.2,0.014,0.0,UK Retail Partners (B2B),1700,31.0,0.17,0.04,0.02,1.15,60
+TVH-141,Under-Bed Zippered Storage Bags (2pc),Storage & Lifestyle,China,FOB,USD,3.1,0.7,0.008,0.12,UK Direct (Online),4300,14.0,0.12,0.0,0.02,2.57,0
+TVH-142,Wire Mesh Desk Organiser Tray,Storage & Lifestyle,China,FOB,USD,3.9,1.0,0.009,0.027,UK Direct (Online),2500,15.5,0.07,0.0,0.02,2.65,0
+TVH-143,Waterproof Picnic Blanket Roll,Storage & Lifestyle,China,FOB,USD,6.2,1.1,0.01,0.12,UK Retail Partners (B2B),2200,24.0,0.21,0.06,0.02,1.15,60
+TVH-144,Canvas Weekender Holdall Bag,Storage & Lifestyle,India,FOB,USD,11.4,1.3,0.012,0.097,UK Direct (Online),1400,42.0,0.06,0.0,0.03,2.73,0
+TVH-145,Recycled Felt Magazine Rack,Storage & Lifestyle,Poland,EXW,EUR,6.8,0.9,0.015,0.0,UK Direct (Online),1350,23.0,0.05,0.0,0.02,2.62,0
+TVH-146,Magnetic Spice Rack Set (12 Jars),Storage & Lifestyle,China,CIF,USD,7.5,2.3,0.013,0.047,UK Retail Partners (B2B),2150,26.0,0.2,0.04,0.03,1.15,60
+TVH-147,Insulated Lunch Tote Bag,Storage & Lifestyle,China,FOB,USD,3.5,0.4,0.004,0.12,UK Direct (Online),4700,15.0,0.1,0.0,0.02,2.5,0
+TVH-148,Collapsible Silicone Travel Kettle,Storage & Lifestyle,China,FOB,USD,8.8,0.85,0.006,0.027,UK Direct (Online),1800,28.0,0.07,0.0,0.04,2.61,0
